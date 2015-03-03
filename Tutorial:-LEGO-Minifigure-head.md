@@ -58,7 +58,9 @@ The hard parts are finished! All we have to do now is select which direction our
 
 ![Setting the output path](http://drive.google.com/uc?export=view&id=0B4mE2PMzEyv1U29aXzRGdG9LTDA)
 
-Make sure you put a full path including the output filename and extension. With that finished, simply hit 'Create'! If everything goes well, you should see the status of the stitching and the successful output message.
+Make sure you put a full path including the output filename and extension. With that finished, simply hit 'Create'! You should see the updating status of the stitching and then the successful output message. If everything went well, you can then go find the result and marvel at its awesomeness:
+
+![Final output](http://drive.google.com/uc?export=view&id=0B4mE2PMzEyv1ZzZ2UWIxa2NOcFE)
 
 ##### Step 6
 Step 6 is up to you! Hope this tutorial was helpful.
