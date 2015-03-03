@@ -11,7 +11,7 @@ The method used is trivially simple. It basically takes a series of images that 
 ### Enough Talk!
 To get started, you can go to either of the following...
 
-* Example use case: [LEGO Minifigure head](https://github.com/AWFeldick/Rotostitch/wiki/Tutorial:-LEGO-Minifigure-head)
+* Example use case: [LEGO Minifigure head](https://github.com/AWFeldick/Rotostitch/wiki/LEGO-Minifigure-head)
 * [User documentation](https://github.com/AWFeldick/Rotostitch/wiki/Rotostitch-User-Documentation)
 
 ...for a tutorial or usage documentation respectively.
