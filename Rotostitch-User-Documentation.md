@@ -1,0 +1,1 @@
+Official Rotostitch user documentation is currently pending, however, the [LEGO Minifigure head](https://github.com/AWFeldick/Rotostitch/wiki/Tutorial:-LEGO-Minifigure-head) tutorial covers pretty much everything there is to know!
